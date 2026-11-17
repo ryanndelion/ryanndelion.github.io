@@ -15,7 +15,7 @@ I received my PhD from SUTD in 2024, where I was fortunate to be advised by Geor
 
 My primary research interest is in studying multiagent systems through the lens of game theory, machine learning and optimization. I am also broadly interested in the intersection between practical ethics, social choice theory and game theory. My PhD thesis revolved around understanding the algorithmic and dynamical properties of online learning algorithms such as Multiplicative Weights Update in various contexts, from multi-agent to quantum settings. My dissertation is titled Online Learning in Games: Clairvoyance, Convergence and Recurrence and can be found <a href="../files/RyannDissertationFinalVersion.pdf" target="_blank">here</a>.
 
-Prior to embarking on my PhD journey, I was an undergrad (also at SUTD), where I studied Operations Research in the ESD pillar. I graduated Summa Cum Laude in 2019.
+<!-- Prior to embarking on my PhD journey, I was an undergrad (also at SUTD), where I studied Operations Research in the ESD pillar. I graduated Summa Cum Laude in 2019. -->
 
 I am always happy to chat (about research or otherwise)! 
 Feel free to reach out to me via email: 
