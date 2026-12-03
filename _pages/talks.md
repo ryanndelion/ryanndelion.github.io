@@ -21,7 +21,7 @@ Some recent and relevant talks:
 <ul>
   <li> Area Chair: ICLR (27'), ICML (27')</li>
   <li> Program Committee: AAAI (25',26',27'), EC (26'), ALT (27').</li>
-  <li> Journal Reviewer: Royal Society Proceedings A, Transactions on Machine Learning Research (TMLR), IEEE Transactions on Automatic Control.</li>
+  <li> Journal Reviewer: Royal Society Proceedings A, Transactions on Machine Learning Research (TMLR), IEEE Transactions on Automatic Control, ACM Transactions on Economics and Computation (TEAC).</li>
   <li> Conference Reviewer: NeurIPS (21',23',Top Reviewer 25',26'), ICML (22',26'), ICLR (24',25',26'), COLT (26'), AAAI (20'‑22'), AAMAS (27').</li>
   <li> Grad. Student Service: SUTD Graduate Student Association (Vice‑President, AY20/21).</li>
 </ul>
