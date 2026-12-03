@@ -10,6 +10,7 @@ author_profile: true
 
 Some recent and relevant talks:
 <ul>
+  <li> Oral Presentation: 'Solving Imperfect-Recall Games via Sum-of-Squares Optimization'. APORS Youth Forum, Singapore, Nov. 2026</li>
   <li> Invited Talk: 'Advancing Dynamics and Equilibrium Computation Beyond Classical Learning in Games'. Singapore University of Technology and Design, Jun. 2026</li>
   <li> Invited Talk: 'Advancing Dynamics and Equilibrium Computation Beyond Classical Learning in Games'. Shanghai University of Finance and Economics, China, Feb. 2026</li>
   <li> Invited Talk: 'No‑Regret Learning and Equilbrium Computation in Quantum Games'. INFORMS International, Singapore, Jul. 2025</li>
